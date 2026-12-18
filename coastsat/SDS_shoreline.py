@@ -501,8 +501,8 @@ def find_wl_contours2(im_ms, im_labels, cloud_mask, im_ref_buffer):
 
     # threshold the sand/water intensities
     int_all = np.append(int_water,int_sand, axis=0)
-    t_mwi = filters.threshold_otsu(int_all[:,0])
-    t_wi = filters.threshold_otsu(int_all[:,1])
+    t_wi = filters.threshold_otsu(int_all[:,0])
+    t_mwi = filters.threshold_otsu(int_all[:,1])
 
     # find contour with Marching-Squares algorithm
     im_wi_buffer = np.copy(im_wi)
